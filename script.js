@@ -1,0 +1,10 @@
+// Button
+const btn = document.getElementById("button");
+const message = document.getElementById("message");
+
+  btn.addEventListener("mouseenter", function () {
+    message.textContent = "Your mouse is on the button."
+  });
+  btn.addEventListener("mouseleave", function () {
+    message.textContent = "Your mouse is not on on the button."
+  });

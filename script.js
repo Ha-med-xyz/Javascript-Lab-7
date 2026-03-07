@@ -37,3 +37,13 @@ inputName.addEventListener("focus", function () {
 inputName.addEventListener("blur", function () {
     messageFocus.textContent = "You are not typing your name."
 });
+
+// Event Delegation
+const list = document.getElementById("productList");
+const buttonMessage = document.getElementById("buttonMessage");
+
+list.addEventListener("click", function (event) {
+    if (event.target.tagName === 'BUTTON') {
+        buttonMessage.textContent = event.target.getAttribute("message");
+    }
+});

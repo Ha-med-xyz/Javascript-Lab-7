@@ -5,20 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Event Handlers</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <div>
+    <div class="container">
         <h2>Mouse Event</h2>
         <button id="button" class="button">Press me</button>
         <p id="message">Your mouse is not on the button</p>
     </div>
-    <div>
+    <div class="container">
         <h2>Keyboard Event</h2>
         <input type="text" id="inputKey">
         <p id="messageKey"></p>
     </div>
-    <div>
+    <div class="container">
         <h2>Form Event</h2>
         <form id="registerForm">
             <label>Username:</label>
@@ -27,13 +28,13 @@
         </form>
         <p id="messageForm"></p>
     </div>
-    <div>
+    <div class="container">
         <h2>Focus Event</h2>
         <label for="name">Name:</label>
         <input type="text" id="inputName" placeholder="Your name goes here.">
         <p id="messageFocus"></p>
     </div>
-    <div>
+    <div class="container">
         <h2>Event Delegation</h2>
         <ul id="productList">
             <button message="Hello!">Button 1</button>

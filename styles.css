@@ -1,0 +1,25 @@
+body {
+    font-family: sans-serif;
+    background: #f7f7ee;
+}
+
+.container {
+    margin: 20px;
+    padding: 20px;
+    background: rgb(233, 228, 202);
+    border-radius: 2rem;
+}
+
+#productList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 8px 10px;
+    margin: 5px;
+    width: 100px;
+    cursor: pointer;
+}

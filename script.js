@@ -17,3 +17,13 @@ const messageKey = document.getElementById("messageKey");
 inputKey.addEventListener("keydown", function(event) {
     messageKey.textContent = event.key;
 });
+
+// Form
+const registerForm = document.getElementById("registerForm");
+const username = document.getElementById("username");
+const messageForm = document.getElementById("messageForm");
+
+registerForm.addEventListener('submit', function(event) {
+    event.preventDefault();
+    messageForm.textContent = "You have registered: " + username.value;
+});

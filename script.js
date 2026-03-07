@@ -8,3 +8,12 @@ const message = document.getElementById("message");
   btn.addEventListener("mouseleave", function () {
     message.textContent = "Your mouse is not on on the button."
   });
+
+  // Keyboard
+
+const inputKey = document.getElementById("inputKey");
+const messageKey = document.getElementById("messageKey");
+
+inputKey.addEventListener("keydown", function(event) {
+    messageKey.textContent = event.key;
+});
